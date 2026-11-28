@@ -11,6 +11,7 @@ export default function Document() {
           rel="stylesheet"
         />
         <meta name="description" content="DevLink - A True professional social networking platform" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <body>

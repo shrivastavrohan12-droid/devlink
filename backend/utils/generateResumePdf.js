@@ -12,7 +12,7 @@ const generateResumePdf = (user, profile, res) => {
     margin: 50,
     info: {
       Title: `${user.name} - Resume`,
-      Author: "Pro Connect",
+      Author: "DevLink",
     },
   });
 
