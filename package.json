@@ -1,0 +1,16 @@
+{
+  "name": "pro-connect-monorepo",
+  "version": "1.0.0",
+  "description": "Pro Connect - Professional Social Networking Platform (MongoDB Atlas)",
+  "scripts": {
+    "backend:dev": "cd backend && npm run dev",
+    "backend:start": "cd backend && npm start",
+    "frontend:dev": "cd frontend && npm run dev",
+    "frontend:build": "cd frontend && npm run build",
+    "frontend:start": "cd frontend && npm start",
+    "test:backend": "cd backend && node scripts/testEndpoints.js"
+  },
+  "keywords": ["pro-connect", "social-network", "nextjs", "express", "mongodb-atlas", "redux-toolkit"],
+  "author": "",
+  "license": "ISC"
+}

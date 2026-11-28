@@ -1,0 +1,236 @@
+.profileContainer {
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  overflow: hidden;
+  box-shadow: var(--card-shadow-soft);
+  margin-bottom: 30px;
+}
+
+.bannerWrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 5;
+  min-height: 130px;
+  max-height: 210px;
+  background-color: #cbd5e1;
+}
+
+.bannerImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.avatarWrapper {
+  position: absolute;
+  bottom: -46px;
+  left: 28px;
+  width: 96px;
+  height: 96px;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  border: 4px solid #ffffff;
+  background-color: var(--bg-subtle);
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.14);
+}
+
+.avatarImg {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.profileContent {
+  padding: 60px 28px 28px;
+}
+
+.nameSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.headerInfo {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.userName {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-dark);
+  line-height: 1.2;
+}
+
+.userUsername {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-top: 3px;
+}
+
+.userHeadline {
+  font-size: 15px;
+  color: var(--text-body);
+  margin-top: 6px;
+}
+
+.actionPillsRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.connectBtn {
+  background-color: var(--primary-blue);
+  color: #ffffff;
+  padding: 8px 22px;
+  border-radius: var(--radius-full);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.connectBtn:hover:not(:disabled) {
+  background-color: var(--primary-blue-hover);
+}
+
+.connectBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.pendingPill {
+  background-color: var(--bg-subtle);
+  color: var(--text-light);
+  padding: 8px 20px;
+  border-radius: var(--radius-full);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: not-allowed;
+}
+
+.connectedPill {
+  background-color: var(--primary-blue-soft);
+  color: var(--primary-blue);
+  border: 1.5px solid var(--primary-blue);
+  padding: 7px 18px;
+  border-radius: var(--radius-full);
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.downloadResumeBtn {
+  background-color: var(--bg-subtle);
+  color: var(--text-body);
+  padding: 9px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.downloadResumeBtn:hover {
+  background-color: var(--primary-blue-soft);
+  color: var(--primary-blue);
+}
+
+.bioSection {
+  margin-bottom: 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.sectionTitle {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 12px;
+}
+
+.bioText {
+  font-size: 14.5px;
+  color: var(--text-body);
+  line-height: 1.6;
+}
+
+.workSection {
+  margin-bottom: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.workCardsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.workCard {
+  background-color: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: 14px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.workTitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.workYears {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.recentActivitySection {
+  padding-top: 24px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.activityList {
+  margin-top: 16px;
+}
+
+.emptyActivity {
+  font-size: 13.5px;
+  color: var(--text-light);
+  padding: 12px 0;
+}
+
+@media (max-width: 600px) {
+  .nameSection {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .avatarWrapper {
+    left: 16px;
+    width: 76px;
+    height: 76px;
+    bottom: -36px;
+  }
+
+  .profileContent {
+    padding: 48px 16px 22px;
+  }
+}
